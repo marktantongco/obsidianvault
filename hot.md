@@ -1,6 +1,6 @@
 ---
 title: Hot Cache
-updated: 2026-12-01T16:59:27Z
+updated: 2026-12-02T22:22:28Z
 ---
 
 # Hot Cache
@@ -8,11 +8,11 @@ updated: 2026-12-01T16:59:27Z
 ## Recent Activity
 - 2026-11-15 [[AGENTS|Vault Agent Conventions]] — Updated note.
 - 2026-11-15 [[SYSTEM-COMPLETE|System Complete]] — Updated note.
-- 2026-11-15 [[journal/2026-07-30-kiro-mcp-agentic-firewall-bedrock-setup|2026-07-30-kiro-mcp-agentic-firewall-bedrock-setup]] — Updated note.
-- 2026-11-15 [[journal/2026-07-21-freebuff-vault-enrichment-session|2026-07-21-freebuff-vault-enrichment-session]] — Updated note.
-- 2026-11-15 [[journal/2026-07-24-freebuff-features-audit-session|2026-07-24-freebuff-features-audit-session]] — Updated note.
-- 2026-11-15 [[journal/2026-07-14-system-admin-tool-installs|2026-07-14-system-admin-tool-installs]] — Updated note.
-- 2026-11-15 [[journal/2026-07-13-second-brain-integration-session|2026-07-13-second-brain-integration-session]] — Updated note.
-- 2026-11-15 [[02_KNOWLEDGE/OWL-AGENT-v4.2|OWL-AGENT v4.2]] — Updated note.
-- 2026-11-15 [[02_KNOWLEDGE/Prompt-Rewriting-Session-2026-08-01|Prompt Rewriting Session - AI System Instructions]] — Updated note.
-- 2026-11-15 [[02_KNOWLEDGE/React-Performance-Optimization-2026|React-Performance-Optimization-2026]] — Updated note.
+- 2026-11-15 [[references/ai-skills-consolidated-framework|AI Skills Consolidated Framework (source)]] — Deduped catalog of ~67 agent skills across 8 domains plus 5-layer routing taxonomy.
+- 2026-11-15 [[references/free-china-proxy-research|Free China Proxy Research (source)]] — Source research on free CN proxies for GLM/MiniMax/DeepSeek; hybrid free+paid recommendation.
+- 2026-11-15 [[references/Obsidian-Markdown-System-Instructions|Obsidian-Markdown-System-Instructions]] — Stub for a target that pages already linked to; created during the 2026-11-13 link repair.
+- 2026-11-15 [[references/AI-Agent-Development-Guide|AI-Agent-Development-Guide]] — Stub for a target that pages already linked to; created during the 2026-11-13 link repair.
+- 2026-11-15 [[references/Wiki-Capture-System-Instructions|Wiki-Capture-System-Instructions]] — Stub for a target that pages already linked to; created during the 2026-11-13 link repair.
+- 2026-11-15 [[entities/lifeos-cli|lifeos-cli]] — Updated note.
+- 2026-11-15 [[entities/DeepSeek|DeepSeek]] — Updated note.
+- 2026-11-15 [[entities/Zhipu-GLM|Zhipu-GLM]] — Updated note.
