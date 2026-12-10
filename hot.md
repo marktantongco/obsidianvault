@@ -1,6 +1,6 @@
 ---
 title: Hot Cache
-updated: 2026-12-09T12:19:05Z
+updated: 2026-12-10T15:01:14Z
 ---
 
 # Hot Cache
@@ -8,11 +8,11 @@ updated: 2026-12-09T12:19:05Z
 ## Recent Activity
 - 2026-11-15 [[AGENTS|Vault Agent Conventions]] — Updated note.
 - 2026-11-15 [[SYSTEM-COMPLETE|System Complete]] — Updated note.
-- 2026-11-15 [[journal/2026-07-30-kiro-mcp-agentic-firewall-bedrock-setup|2026-07-30-kiro-mcp-agentic-firewall-bedrock-setup]] — Updated note.
-- 2026-11-15 [[journal/2026-07-21-freebuff-vault-enrichment-session|2026-07-21-freebuff-vault-enrichment-session]] — Updated note.
-- 2026-11-15 [[journal/2026-07-24-freebuff-features-audit-session|2026-07-24-freebuff-features-audit-session]] — Updated note.
-- 2026-11-15 [[journal/2026-07-14-system-admin-tool-installs|2026-07-14-system-admin-tool-installs]] — Updated note.
-- 2026-11-15 [[journal/2026-07-13-second-brain-integration-session|2026-07-13-second-brain-integration-session]] — Updated note.
-- 2026-11-15 [[02_KNOWLEDGE/OWL-AGENT-v4.2|OWL-AGENT v4.2]] — Updated note.
-- 2026-11-15 [[02_KNOWLEDGE/Prompt-Rewriting-Session-2026-08-01|Prompt Rewriting Session - AI System Instructions]] — Updated note.
+- 2026-11-15 [[02_KNOWLEDGE/React-Performance-Patterns|React-Performance-Patterns]] — Updated note.
+- 2026-11-15 [[02_KNOWLEDGE/Kiro-CLI-Pool-Proxy-Debug|Kiro CLI Pool-Proxy — Architecture & 403 Debug]] — Updated note.
+- 2026-11-15 [[02_KNOWLEDGE/owl-agent-obsidian-skills-session|OWL-AGENT and Obsidian Skills Integration]] — Full session log — OWL-AGENT v4.2 deployment, obsidian-skills install, worktree + wiki alignment
 - 2026-11-15 [[02_KNOWLEDGE/React-Performance-Optimization-2026|React-Performance-Optimization-2026]] — Updated note.
+- 2026-11-15 [[02_KNOWLEDGE/Prompt-Rewriting-Session-2026-08-01|Prompt Rewriting Session - AI System Instructions]] — Updated note.
+- 2026-11-15 [[02_KNOWLEDGE/OWL-AGENT-v4.2|OWL-AGENT v4.2]] — Updated note.
+- 2026-11-15 [[02_KNOWLEDGE/React-Server-Components-2026|React-Server-Components-2026]] — Updated note.
+- 2026-11-15 [[entities/Owl-Agent|Owl-Agent]] — Updated note.
