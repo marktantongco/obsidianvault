@@ -1,6 +1,6 @@
 ---
 title: Hot Cache
-updated: 2026-12-15T19:59:38Z
+updated: 2026-12-16T12:03:12Z
 ---
 
 # Hot Cache
