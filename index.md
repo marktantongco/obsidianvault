@@ -1,11 +1,11 @@
 ---
 title: Wiki Index
-updated: 2026-12-18T06:12:32Z
+updated: 2026-12-19T05:54:49Z
 ---
 
 # Wiki Index
 
-*Last updated: 2026-12-18T06:12:32Z*
+*Last updated: 2026-12-19T05:54:49Z*
 
 ## Concepts
 - [[concepts/agentic-stack|agentic-stack]]
